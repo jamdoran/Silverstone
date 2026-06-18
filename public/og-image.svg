@@ -35,26 +35,26 @@
   </g>
 
   <!-- Headline -->
-  <text x="96" y="290" font-family="Sora, Arial, sans-serif" font-size="74" font-weight="800" fill="#eaf0fb">Wholesale photographic</text>
-  <text x="96" y="378" font-family="Sora, Arial, sans-serif" font-size="74" font-weight="800" fill="url(#grad)">printers &amp; solutions</text>
+  <text x="96" y="282" font-family="Sora, Arial, sans-serif" font-size="72" font-weight="800" fill="#eaf0fb">Wholesale photographic</text>
+  <text x="96" y="366" font-family="Sora, Arial, sans-serif" font-size="72" font-weight="800" fill="url(#grad)">printers &amp; solutions</text>
 
   <!-- Sub copy -->
-  <text x="96" y="438" font-family="Arial, sans-serif" font-size="27" fill="#9aa8c6">Printers · Photo kiosks · ID stations · Consumables · Media</text>
-  <text x="96" y="478" font-family="Arial, sans-serif" font-size="27" fill="#9aa8c6">Supplied, installed &amp; serviced across Ireland.</text>
+  <text x="96" y="430" font-family="Arial, sans-serif" font-size="27" fill="#9aa8c6">Printers · Photo kiosks · ID stations · Consumables · Media</text>
+  <text x="96" y="468" font-family="Arial, sans-serif" font-size="27" fill="#9aa8c6">Supplied, installed &amp; serviced across Ireland.</text>
 
-  <!-- Contact pill -->
-  <g transform="translate(96 520)">
-    <rect width="430" height="58" rx="29" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12" />
-    <circle cx="34" cy="29" r="7" fill="#22d3ee" />
-    <text x="58" y="38" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#eaf0fb">+353 (0)1 282 3688</text>
-    <text x="270" y="38" font-family="Arial, sans-serif" font-size="20" fill="#6b7a9c">silverstonemedia.ie</text>
+  <!-- Contact: phone on top, website stacked underneath -->
+  <g transform="translate(96 506)">
+    <rect width="362" height="96" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12" />
+    <circle cx="36" cy="42" r="7" fill="#22d3ee" />
+    <text x="58" y="51" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#eaf0fb">+353 (0)1 282 3688</text>
+    <text x="58" y="82" font-family="Arial, sans-serif" font-size="21" fill="#9aa8c6">silverstonemedia.ie</text>
   </g>
 
-  <!-- CMYK swatches -->
-  <g transform="translate(940 230)">
-    <rect width="76" height="76" rx="16" fill="#22d3ee" />
-    <rect x="88" width="76" height="76" rx="16" fill="#ec4899" />
-    <rect y="88" width="76" height="76" rx="16" fill="#fbbf24" />
-    <rect x="88" y="88" width="76" height="76" rx="16" fill="#334155" />
+  <!-- CMYK swatches (bottom-right, clear of the headline) -->
+  <g transform="translate(952 426)">
+    <rect width="70" height="70" rx="15" fill="#22d3ee" />
+    <rect x="82" width="70" height="70" rx="15" fill="#ec4899" />
+    <rect y="82" width="70" height="70" rx="15" fill="#fbbf24" />
+    <rect x="82" y="82" width="70" height="70" rx="15" fill="#334155" />
   </g>
 </svg>
