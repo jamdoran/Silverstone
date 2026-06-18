@@ -5,11 +5,11 @@ const icons = ['headset', 'remote', 'box']
 
 export default function Support() {
   return (
-    <section className="section" id="support">
+    <section className="section" id="support" aria-labelledby="support-heading">
       <div className="container support">
         <div className="support__intro" data-reveal>
           <span className="eyebrow eyebrow--muted">Support &amp; service</span>
-          <h2 className="section__title">Help when it matters, not days later</h2>
+          <h2 className="section__title" id="support-heading">Help when it matters, not days later</h2>
           <p className="section__intro support__lede">
             Technology only pays its way when it keeps running. Our helpdesk and remote support keep your
             kiosks and ID stations producing prints with as little downtime as possible.

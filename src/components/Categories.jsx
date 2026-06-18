@@ -3,11 +3,11 @@ import { categories } from '../data/content.js'
 
 export default function Categories() {
   return (
-    <section className="section" id="products">
+    <section className="section" id="products" aria-labelledby="products-heading">
       <div className="container">
         <header className="section__head" data-reveal>
           <span className="eyebrow eyebrow--muted">What we supply</span>
-          <h2 className="section__title">Everything for the photographic counter</h2>
+          <h2 className="section__title" id="products-heading">Everything for the photographic counter</h2>
           <p className="section__intro">
             Four core ranges cover the whole workflow — from the printers and kiosks on your shop floor
             to the media, ink and finishing that turn a job into a finished product.

@@ -3,7 +3,7 @@ import { company, stats, contact } from '../data/content.js'
 
 export default function Hero() {
   return (
-    <section className="hero" id="top">
+    <section className="hero" id="top" aria-labelledby="hero-heading">
       <div className="hero__bg" aria-hidden="true">
         <span className="hero__glow hero__glow--cyan" />
         <span className="hero__glow hero__glow--pink" />
@@ -17,7 +17,7 @@ export default function Hero() {
             Wholesale photographic printers · Ireland
           </span>
 
-          <h1 className="hero__title">
+          <h1 className="hero__title" id="hero-heading">
             A complete <span className="text-gradient">photographic solution</span> for your business.
           </h1>
 

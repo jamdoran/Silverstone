@@ -20,11 +20,11 @@ export default function Contact() {
   }
 
   return (
-    <section className="section" id="contact">
+    <section className="section" id="contact" aria-labelledby="contact-heading">
       <div className="container contact">
         <div className="contact__info" data-reveal>
           <span className="eyebrow eyebrow--muted">Get in touch</span>
-          <h2 className="section__title">Let&rsquo;s set up your photographic counter</h2>
+          <h2 className="section__title" id="contact-heading">Let&rsquo;s set up your photographic counter</h2>
           <p className="section__intro">
             Tell us about your business and what you need. We&rsquo;ll recommend the right printers, kiosks
             and media — and look after installation and support.
