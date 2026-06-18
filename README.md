@@ -11,6 +11,9 @@ follow that section.
 
 ## Contents
 
+> 👉 **Not very technical, or just want to see the site running on your Mac first?**
+> Start with **[Test it on your Mac (step by step)](#test-it-on-your-mac-step-by-step)** below.
+
 1. [Prerequisites](#1-prerequisites)
 2. [Get the code running locally](#2-get-the-code-running-locally)
 3. [Build for production](#3-build-for-production)
@@ -24,6 +27,134 @@ follow that section.
 6. [Connect a custom domain & HTTPS](#6-connect-a-custom-domain--https)
 7. [After going live](#7-after-going-live)
 8. [Project structure](#8-project-structure)
+
+---
+
+## Test it on your Mac (step by step)
+
+Want to see the website running on your own Mac before it goes anywhere? Follow these
+steps in order — **no coding or experience needed**. The first time takes about ten
+minutes; after that it's two quick commands.
+
+> Throughout, **"Terminal"** is the app that lets you type commands. Don't worry about
+> what the commands mean — just type (or copy/paste) them exactly and press **Return**.
+
+### Step 1 — Install Node.js (one time only)
+
+Node.js is the free engine that runs the website on your computer.
+
+1. Go to **<https://nodejs.org>** in your web browser.
+2. Click the big button that says **"LTS"** (the recommended version) to download it.
+3. Open the downloaded file (it ends in `.pkg`) from your Downloads, and click
+   **Continue → Continue → Agree → Install**. Enter your Mac password if asked.
+4. When it says the installation was successful, click **Close**. That's it — you only
+   ever do this once.
+
+### Step 2 — Get the project onto your Mac
+
+- **If you already have the project folder** (for example in `Documents`), skip to Step 3.
+- **Otherwise, download it from GitHub:**
+  1. Go to **<https://github.com/jamdoran/Silverstone>**.
+  2. Click the green **"Code"** button, then **"Download ZIP"**.
+  3. Open your **Downloads** folder and double-click the ZIP file to unzip it. You'll get
+     a folder called **`Silverstone`** (or `Silverstone-main`).
+
+### Step 3 — Open the Terminal app
+
+1. Press **Command (⌘) + Spacebar** to open Spotlight search.
+2. Type **`Terminal`** and press **Return**.
+3. A small window with text opens. This is where you'll type the next few commands.
+
+### Step 4 — Point Terminal at the project folder
+
+In the Terminal window:
+
+1. Type `cd` followed by **one space** (don't press Return yet):
+
+   ```
+   cd 
+   ```
+
+2. **Drag the project folder** from Finder straight onto the Terminal window and let go.
+   Terminal fills in the folder's location for you automatically.
+3. Now press **Return**. (You've just told Terminal to work inside that folder.)
+
+### Step 5 — Install the project's parts (one time only)
+
+Type this and press **Return**:
+
+```bash
+npm install
+```
+
+Wait for it to finish — it may take a minute or two and print a lot of text. Any lines
+that say `warn` are normal and safe to ignore. You're done when you get a normal cursor
+back. (You only need to do this once per computer.)
+
+### Step 6 — Start the website
+
+Type this and press **Return**:
+
+```bash
+npm run dev
+```
+
+After a moment it prints something like:
+
+```
+  ➜  Local:   http://localhost:5173/
+```
+
+Leave this Terminal window open — it keeps the website running.
+
+### Step 7 — Open it in your browser
+
+Hold the **Command (⌘)** key and **click** the `http://localhost:5173/` link in
+Terminal. (Or copy that address and paste it into Safari or Chrome.) The website opens.
+
+### Step 8 — Have a look around
+
+- Scroll through the whole page.
+- Make the browser window **narrow** (drag its left edge) to see the mobile layout and
+  the pop-out menu button — this is how it looks on a phone.
+- Try the **"Send enquiry"** form at the bottom. It will open your **Mail** app with the
+  message pre-filled — that's expected behaviour, and nothing is actually sent while
+  testing.
+
+### Step 9 — Stop the website when you're finished
+
+1. Click back on the **Terminal** window.
+2. Press **Control + C** (the `Ctrl` key, not Command). The website stops.
+3. You can now close Terminal.
+
+### Next time (the quick version)
+
+You won't need to install anything again. Just:
+
+1. Open **Terminal** (Step 3).
+2. Do **Step 4** (type `cd `, drag the folder in, press Return).
+3. Type `npm run dev` and press Return, then Command-click the link.
+
+### If something goes wrong
+
+| What you see | What to do |
+| --- | --- |
+| `command not found: npm` | Node.js isn't installed yet, or Terminal was already open. Do Step 1, then **close Terminal and open a new window**. |
+| It opened `http://localhost:5174` (a different number) | That's fine — the usual address was busy. Just use whatever address Terminal shows. |
+| The page is blank or unstyled for a second | It's still starting up. Wait a few seconds and **refresh** the browser. |
+| You're stuck | Press **Control + C** in Terminal to stop, close everything, and start again from Step 3. |
+
+### Optional — see the "real" production version
+
+The steps above run a developer preview. To see the exact, optimised version your
+visitors will get, stop the site (Step 9), then run:
+
+```bash
+npm run build
+npm run preview
+```
+
+Then Command-click the address it prints (usually `http://localhost:4173/`).
 
 ---
 
